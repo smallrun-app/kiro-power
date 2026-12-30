@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "smallrun",
+  "version": "0.1.0",
+  "description": "Deploy the web apps you build in Kiro to SmallRun, then manage them: logs, rollbacks, backups, size and who can open them.",
+  "author": {
+    "name": "SmallRun",
+    "url": "https://www.smallrun.app"
+  },
+  "homepage": "https://www.smallrun.app",
+  "repository": "https://github.com/smallrun-app/kiro-power",
+  "license": "MIT",
+  "keywords": [
+    "smallrun",
+    "deploy",
+    "hosting",
+    "web app",
+    "internal tool"
+  ]
+}
