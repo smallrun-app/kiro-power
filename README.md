@@ -41,10 +41,10 @@ It has no steering files, hooks or scripts.
 
 ## Connect
 
-In the Kiro IDE, open the Powers panel, choose Add Custom Power, then Import
-power from a repository URL, and enter
-`https://github.com/smallrun-app/kiro-power`. Kiro opens the browser when it
-connects to the `smallrun` server.
+In the Kiro IDE, open a project and select Kiro Settings in the activity bar.
+In its Powers section, choose Add Custom Power, then Import power from a
+repository URL, and enter `https://github.com/smallrun-app/kiro-power`. Kiro
+opens the browser when it connects to the `smallrun` server.
 
 You sign in to SmallRun in the browser and approve the connection; a new
 account is opened at that step. The connection appears as an access token in
